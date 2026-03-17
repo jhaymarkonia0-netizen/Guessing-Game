@@ -1,0 +1,12 @@
+C:\Users\oniaj\source\repos\GuessWord\bin\Debug\GuessWord.exe.config
+C:\Users\oniaj\source\repos\GuessWord\bin\Debug\GuessWord.exe
+C:\Users\oniaj\source\repos\GuessWord\bin\Debug\GuessWord.pdb
+C:\Users\oniaj\source\repos\GuessWord\obj\Debug\GuessWord.csproj.AssemblyReference.cache
+C:\Users\oniaj\source\repos\GuessWord\obj\Debug\GuessWord.Form1.resources
+C:\Users\oniaj\source\repos\GuessWord\obj\Debug\GuessWord.Properties.Resources.resources
+C:\Users\oniaj\source\repos\GuessWord\obj\Debug\GuessWord.csproj.GenerateResource.cache
+C:\Users\oniaj\source\repos\GuessWord\obj\Debug\GuessWord.csproj.CoreCompileInputs.cache
+C:\Users\oniaj\source\repos\GuessWord\obj\Debug\GuessWord.exe
+C:\Users\oniaj\source\repos\GuessWord\obj\Debug\GuessWord.pdb
+C:\Users\oniaj\source\repos\GuessWord\obj\Debug\GuessWord.enterGame.resources
+C:\Users\oniaj\source\repos\GuessWord\obj\Debug\GuessWord.Settings.resources
